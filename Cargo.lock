@@ -493,9 +493,9 @@ dependencies = [
 
 [[package]]
 name = "charton"
-version = "0.10.0"
+version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "86402edfd688066f71247572c06e16e481b1601a36ce629040f82be4d5165554"
+checksum = "9ec9e0bfc356e3c36de1b5e72f1c5284353609d92dbe6903f43a13d319e35a3a"
 dependencies = [
  "ab_glyph",
  "fontdb",
