@@ -74,10 +74,10 @@ charton = { version = "0.10.0", features = ["pdf"], optional = true }
 nuts-rs = { version = "0.19.1", optional = true }
 sha2 = "0.11.0"
 calamine = { version = "0.40.0", optional = true }
-parquet = { version = "59.3.3", default-features = false, features = ["arrow", "snap", "flate2", "flate2-rust_backend"], optional = true }
-arrow-array = { version = "59.3.3", optional = true }
-arrow-cast = { version = "59.3.3", optional = true }
-arrow-schema = { version = "59.3.3", optional = true }
+parquet = { version = "60.3.0", default-features = false, features = ["arrow", "snap", "flate2", "flate2-rust_backend"], optional = true }
+arrow-array = { version = "60.3.0", optional = true }
+arrow-cast = { version = "60.3.0", optional = true }
+arrow-schema = { version = "60.3.0", optional = true }
 
 [dev-dependencies]
 approx = "0.7.0"
